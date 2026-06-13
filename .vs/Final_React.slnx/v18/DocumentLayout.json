@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Final_React\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
@@ -82,7 +78,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "AdminDashboard.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\AdminDashboard.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\pages\\AdminDashboard.jsx",
@@ -103,7 +99,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "App.css",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.css",
               "RelativeDocumentMoniker": "final_react.client\\src\\App.css",
@@ -115,7 +111,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "main.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\main.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\main.jsx",
@@ -127,7 +123,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "Login.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Login.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\pages\\Login.jsx",
@@ -140,19 +136,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "index.css",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\index.css",
-              "RelativeDocumentMoniker": "final_react.client\\src\\index.css",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\index.css*",
-              "RelativeToolTip": "final_react.client\\src\\index.css*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-06-13T09:29:52.469Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "App.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\App.jsx",
@@ -165,7 +148,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "ParentDashboard.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\ParentDashboard.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\pages\\ParentDashboard.jsx",
@@ -177,7 +160,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Child.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Models\\Child.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Models\\Child.cs",
@@ -189,7 +172,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "Home.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Home.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\pages\\Home.jsx",
@@ -201,7 +184,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AuthController.cs",
@@ -213,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "Navbar.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\Navbar.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\components\\Navbar.jsx",
@@ -225,7 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Final_React.Server\\Properties\\launchSettings.json",
@@ -237,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "DailyReportsController.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\DailyReportsController.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\DailyReportsController.cs",
@@ -249,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
               "Title": "ChildrenController.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\ChildrenController.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\ChildrenController.cs",
@@ -261,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 13,
               "Title": "AttendanceController.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AttendanceController.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AttendanceController.cs",
@@ -273,7 +256,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 14,
               "Title": "AnnouncementsController.cs",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AnnouncementsController.cs",
               "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AnnouncementsController.cs",
@@ -285,7 +268,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 15,
               "Title": "ProtectedRoute.jsx",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\ProtectedRoute.jsx",
               "RelativeDocumentMoniker": "final_react.client\\src\\components\\ProtectedRoute.jsx",
