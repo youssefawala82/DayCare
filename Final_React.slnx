@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="final_react.client/final_react.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Final_React.Server/Final_React.Server.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:56154",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\..\\final_react.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

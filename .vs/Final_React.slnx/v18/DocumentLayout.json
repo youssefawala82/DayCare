@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Final_React\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\main.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\models\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\models\\child.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\pages\\parentdashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\pages\\parentdashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\pages\\home.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\pages\\home.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\pages\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\pages\\login.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\pages\\admindashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\pages\\admindashboard.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\components\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\components\\navbar.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\controllers\\dailyreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\controllers\\dailyreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\controllers\\childrencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\controllers\\childrencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|c:\\users\\user\\source\\repos\\final_react\\final_react.server\\controllers\\announcementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4505E57D-88A4-CC3D-4036-739256E08306}|Final_React.Server\\Final_React.Server.csproj|solutionrelative:final_react.server\\controllers\\announcementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|c:\\users\\user\\source\\repos\\final_react\\final_react.client\\src\\components\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{DD1AE57C-EE3E-89E6-7357-E72A7A9F3320}|final_react.client\\final_react.client.esproj|solutionrelative:final_react.client\\src\\components\\protectedroute.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminDashboard.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\AdminDashboard.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\pages\\AdminDashboard.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\AdminDashboard.jsx",
+              "RelativeToolTip": "final_react.client\\src\\pages\\AdminDashboard.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALgBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:17:25.413Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.css",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.css",
+              "RelativeDocumentMoniker": "final_react.client\\src\\App.css",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.css",
+              "RelativeToolTip": "final_react.client\\src\\App.css",
+              "ViewState": "AgIAACECAAAAAAAAAAAUwEACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-13T17:58:10.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\main.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\main.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\main.jsx",
+              "RelativeToolTip": "final_react.client\\src\\main.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:30:18.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Login.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\pages\\Login.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Login.jsx",
+              "RelativeToolTip": "final_react.client\\src\\pages\\Login.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:15:34.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\index.css",
+              "RelativeDocumentMoniker": "final_react.client\\src\\index.css",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\index.css*",
+              "RelativeToolTip": "final_react.client\\src\\index.css*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-13T09:29:52.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\App.jsx",
+              "RelativeToolTip": "final_react.client\\src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:48:54.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ParentDashboard.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\ParentDashboard.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\pages\\ParentDashboard.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\ParentDashboard.jsx",
+              "RelativeToolTip": "final_react.client\\src\\pages\\ParentDashboard.jsx",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:16:15.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Child.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Models\\Child.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Models\\Child.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Models\\Child.cs",
+              "RelativeToolTip": "Final_React.Server\\Models\\Child.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:40:29.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Home.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\pages\\Home.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\pages\\Home.jsx",
+              "RelativeToolTip": "final_react.client\\src\\pages\\Home.jsx",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAowGsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:14:03.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Final_React.Server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:20:08.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Navbar.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\Navbar.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\components\\Navbar.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\Navbar.jsx",
+              "RelativeToolTip": "final_react.client\\src\\components\\Navbar.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-06-13T09:13:39.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Final_React.Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Final_React.Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAACoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-10T12:17:20.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DailyReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\DailyReportsController.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\DailyReportsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\DailyReportsController.cs",
+              "RelativeToolTip": "Final_React.Server\\Controllers\\DailyReportsController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAA/wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:20:34.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChildrenController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\ChildrenController.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\ChildrenController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\ChildrenController.cs",
+              "RelativeToolTip": "Final_React.Server\\Controllers\\ChildrenController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:20:17.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AttendanceController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "Final_React.Server\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAswCUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:19:45.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnnouncementsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AnnouncementsController.cs",
+              "RelativeDocumentMoniker": "Final_React.Server\\Controllers\\AnnouncementsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\Final_React.Server\\Controllers\\AnnouncementsController.cs",
+              "RelativeToolTip": "Final_React.Server\\Controllers\\AnnouncementsController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAA9wBMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T12:17:32.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProtectedRoute.jsx",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\ProtectedRoute.jsx",
+              "RelativeDocumentMoniker": "final_react.client\\src\\components\\ProtectedRoute.jsx",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Final_React\\final_react.client\\src\\components\\ProtectedRoute.jsx",
+              "RelativeToolTip": "final_react.client\\src\\components\\ProtectedRoute.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-05-28T13:34:56.996Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

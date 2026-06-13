@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Final_React.Server\\Final_React.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

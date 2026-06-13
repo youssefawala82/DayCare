@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+
+# Build outputs
+**/bin/
+**/obj/
+**/publish/
+
+# Node modules
+**/node_modules/
+
+# React build
+**/dist/
+
+# Logs
+*.log

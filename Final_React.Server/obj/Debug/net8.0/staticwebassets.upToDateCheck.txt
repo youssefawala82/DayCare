@@ -1,0 +1,5 @@
+wwwroot\assets\index-BW16pmZo.js
+wwwroot\assets\index-CvXWgR4S.css
+wwwroot\favicon.svg
+wwwroot\icons.svg
+wwwroot\index.html
